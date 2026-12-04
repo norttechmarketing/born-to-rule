@@ -12,6 +12,8 @@ class Game(BaseHTTPRequestHandler):
   if cookie:self.send_header('Set-Cookie','realm='+cookie+'; HttpOnly; SameSite=Strict; Path=/; Max-Age=2592000')
   self.end_headers();self.wfile.write(json.dumps(data).encode())
  def do_GET(self):
+  if self.path=='/auren.webp':
+   self.send_response(200);self.send_header('Content-Type','image/webp');self.end_headers();self.wfile.write((root/'auren.webp').read_bytes());return
   if self.path=='/':
    self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8');self.end_headers();self.wfile.write((root/'index.html').read_bytes());return
   with lock:
