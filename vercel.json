@@ -1,0 +1,28 @@
+{
+  "rewrites": [
+    {
+      "source": "/status",
+      "destination": "/api/game?action=status"
+    },
+    {
+      "source": "/join",
+      "destination": "/api/game?action=join"
+    },
+    {
+      "source": "/world",
+      "destination": "/api/game?action=world"
+    },
+    {
+      "source": "/move",
+      "destination": "/api/game?action=move"
+    },
+    {
+      "source": "/mission",
+      "destination": "/api/game?action=mission"
+    },
+    {
+      "source": "/chat",
+      "destination": "/api/game?action=chat"
+    }
+  ]
+}
